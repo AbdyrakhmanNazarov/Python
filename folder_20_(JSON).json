@@ -1,0 +1,26 @@
+[
+    {
+        "model": "iPhone 13 pro",
+        "brend": "Apple",
+        "price": 1099,
+        "quantity": 5
+    },
+    {
+        "model": "iPhone 14 pro",
+        "brend": "Apple",
+        "price": 1199,
+        "quantity": 2
+    },
+    {
+        "model": "iPhone 15 pro",
+        "brend": "Apple",
+        "price": 1299,
+        "quantity": 10
+    },
+    {
+        "model": "Nokia",
+        "brend": "Nokia",
+        "price": 150,
+        "quantity": 10
+    }
+]
